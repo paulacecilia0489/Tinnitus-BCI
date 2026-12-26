@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# local runs (published results live in results/)
+/out/
+/out_real/
+*.log
+
+# EEG recordings: download from PhysioNet, do not redistribute here
+mne_data/
+*.edf
